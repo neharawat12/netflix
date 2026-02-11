@@ -1,0 +1,45 @@
+.faq-section {
+  background-color: #000;
+  color: white;
+  padding: 40px 8%;
+}
+
+.faq-section h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+.faq-item {
+  margin-bottom: 10px;
+  border: none;
+}
+
+.faq-question {
+  background: #232323;
+  padding: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  font-size: 18px;
+  list-style: none;
+}
+
+.faq-question:hover {
+  background: #2f2f2f;
+}
+
+.faq-question::marker {
+  display: none;
+}
+
+.icon {
+  font-size: 22px;
+}
+
+.faq-answer {
+  background: #232323;
+  padding: 18px;
+  margin-top: 1px;
+  white-space: pre-line;
+}
